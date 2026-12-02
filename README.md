@@ -1,11 +1,7 @@
-# Hi，我是你的昵称 👋
-
-一名热爱编程的开发者。
-
-### 🛠️ 技术栈
+# 王哇塞☁️
 
 ![技术栈](https://skillicons.dev/icons?i=java,spring,mysql,redis,git,docker)
-
+立志做一名全栈大佬的Java大手子
 ### 🌱 关于我
 
 - 正在学习：Java / Spring Boot
